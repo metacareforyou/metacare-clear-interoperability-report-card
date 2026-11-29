@@ -3,9 +3,12 @@
   "private": true,
   "type": "module",
   "description": "Local ONC Inferno Da Vinci CRD, DTR and PAS results for MetaCare Clear, on synthetic data, with drafted test kit defects.",
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
-    "test": "node --test scripts/test",
-    "check": "node --test scripts/test && node scripts/check-secrets.mjs",
+    "test": "node --test \"scripts/test/*.test.mjs\"",
+    "check": "node --test \"scripts/test/*.test.mjs\" && node scripts/check-secrets.mjs",
     "render": "node scripts/import-run.mjs --render"
   }
 }
